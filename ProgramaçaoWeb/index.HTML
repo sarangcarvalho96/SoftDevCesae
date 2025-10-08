@@ -1,18 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
-<body>
-<section>
- <h1> Sara Carvalho </h1> 
+ </head>
+ <body>
+ <!-- olá, esta parte é a informação sobre mim :) -->
+ <section>
+ <main>
+ <Title> A little about me </Title>
+ <header><h1> 
+    <p style="color: rgb(255, 120, 143)"> Sara Carvalho 
+ </h1>
+ </header>
 
- <img src="https://wallpapers.com/images/hd/cute-cat-eyes-profile-picture-uq3edzmg1guze2hh.jpg" alt="imagem demo" width=" 200">
- 
- <p> SoftDev student @ <a href="https://www.cesaedigital.pt/fldrSite/default.aspx" target="_blank">Cesae Digital ^^ </a> </p>
- 
+ <img src="yourimage.jpg" width="200">
+
+ <p> - SoftDev student @ <a href="https://www.cesaedigital.pt/fldrSite/default.aspx" target="_blank">Cesae Digital ^^ </a> </p>
+  
+ <!-- Listinha de + informação sobre mim -->
 
   <ul> 
     <li style="list-style-type: circle">28 years old</li>
@@ -20,15 +27,74 @@
     <li style="list-style-type: circle">She/Her</li>
  </ul>
  </section>
+ </main>
+ 
+ <!-- Um video de gatinhos porque gosto de gatinhos -->
 
+ <aside>
+ <section>
  <p>
-    <h5>Here's a video!!</h5>
+    <h5>Here's the cutest video you'll see today!!</h5>
     <p>
- <video source src="video.mp4" controls>
-    </video></p> 
- 
- 
 
+ <iframe width="300" height="200" src="https://www.youtube.com/embed/y0sF5xhGreA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+ </iframe>"
+</section> 
+
+  <!-- Preferi fazer uma subscrição de newsletter ao invés de um tipico formulário -->
+ <section>
+ <h2>Sign up to my newsletter</h2>
+    
+    <form action="processa.php" method="POST">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+
+        <button type="submit">Sign up</button>
+
+
+
+
+        </form>
+
+ </section>
+
+ <!-- ainda tenho de melhor esta tabela -->
+
+ <section>
+ <p>
+ <table> 
+    <th>Previous jobs i've had</th>
+
+    <tr>
+        <td>Barista</td>
+        <td>Costa Coffee & Starbucks</td>
+
+    </tr>
+    <tr>
+        <td>Logistics Specialist</td>
+        <td>ALLYN</td>
+    </tr>
+    <tr>
+        <td>Hotel Receptionist</td>
+        <td>Various Hotels</td>
+    </tr>
+    <tr>
+        <td>Cinema Clerk</td>
+        <td>Cinemas NOS</td>
+    </tr>
+</table>
+</p>
+</section>
+</aside>  
+
+ <!-- nota final -->
+
+<footer>
+<h5>thanks for checking this page out!</h5>
+</footer>
  
 
 </body>
